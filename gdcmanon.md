@@ -1,4 +1,4 @@
-## Using the gdcmanon tool for Anonymization
+## Using the gdcmanon tool for Anonymization on LINUX
 
 1. Create Certificates  (liverAnon= root of many dicom directories)
 ```
