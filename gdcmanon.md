@@ -4,7 +4,13 @@
 ```
 openssl genrsa -out private.pem
 openssl req -new -key private.pem -x509 -days 365 -out certificate.pem
-gdcmanon --certificate certificate.pem -r --continue -e  ~/Desktop/liver ~/Desktop/liverAnonReversable
+```
+2. Encrypt with certificates
+```
+gdcmanon --certificate certificate.pem -r --continue -e  ~/Desktop/liver ~/Desktop/liverAnonReversible
+```
 
-gdcmanon -r --dumb  --remove 400,500 --remove 12,62 --remove 12,63    ~/Desktop/liverAnon ~/Desktop/liverAnonNonreversible
+3. Remove Certificate Info so to make IRREVERSIBLE 
+```
+gdcmanon -r --dumb  --remove 400,500 --remove 12,62 --remove 12,63    ~/Desktop/liverAnon ~/Desktop/liverAnonIrreversible
 ```
