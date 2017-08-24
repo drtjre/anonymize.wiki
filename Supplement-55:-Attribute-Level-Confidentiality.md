@@ -1,56 +1,52 @@
-Digital Imaging and Communications in Medicine (DICOM)
-Supplement 55: Attribute Level Confidentiality (including De-identification)
+BasicApplicationLevelConfidentialityProfileAttributesAttributeNameTag
+(0008,0014)     InstanceCreatorUID
+(0008,0018)     SOPInstanceUID
+(0008,0050)     AccessionNumber
+(0008,0080)     InstitutionName
+(0008,0081)     InstitutionAddress
+(0008,0090)     ReferringPhysiciansName
+(0008,0092)     ReferringPhysiciansAddress
+(0008,0094)     ReferringPhysiciansTelephoneNumbers
+(0008,1010)     StationName
+(0008,1030)     StudyDescription
+(0008,103E)     SeriesDescription
+(0008,1040)     InstitutionalDepartmentName
+(0008,1048)     PhysicianofRecord
+(0008,1050)     PerformingPhysiciansName
+(0008,1060)     NameofPhysicianReadingStudy
+(0008,1070)     OperatorsName
+(0008,1080)     AdmittingDiagnosesDescription
+(0008,1155)     ReferencedSOPInstanceUID
+(0008,2111)     DerivationDescription
+(0010,0010)     PatientsName
+(0010,0020)     PatientID
+(0010,0030)     PatientsBirthDate
+(0010,0032)     PatientsBirthTime
+(0010,0040)     PatientsSex
+(0010,1000)     OtherPatientIds
+(0010,1001)     OtherPatientNames
+(0010,1010)     PatientsAge
 
+SecuritySupplement-AttributeLevelConfidentialityPage14
+(0010,1020)     PatientsSize
+(0010,1030)     PatientsWeight
+(0010,1090)     MedicalRecordLocator
+(0010,2160)     EthnicGroup
+(0010,2180)     Occupation
+(0010,21B0)     AdditionalPatientsHistory
+(0010,4000)     PatientComments
+(0018,1000)     DeviceSerialNumber
+(0018,1030)     ProtocolName
+(0020,000D)     StudyInstanceUID
+(0020,000E)     SeriesInstanceUID
+(0020,0010)     StudyID
+(0020,0052)     FrameofReferenceUID
+(0020,0200)     SynchronizationFrameofReferenceUID
+(0020,4000)     ImageComments
+(0040,0275)     RequestAttributesSequence
+(0040,A124)     UID
+(0040,A730)     ContentSequence
+(0088,0140)     StorageMediaFile-setUID
+(3006,0024)     ReferencedFrameofReferenceUID
+(3006,00C2)     RelatedFrameofReferenceUID
 
- Basic Application Level Confidentiality Profile Attributes
-Attribute Name Tag
-Instance Creator UID (0008,0014)
-SOP Instance UID (0008,0018)
-Accession Number (0008,0050)
-Institution Name (0008,0080)
-Institution Address (0008,0081)
-Referring Physician’s Name (0008,0090)
-Referring Physician’s Address (0008,0092)
-Referring Physician’s Telephone Numbers (0008,0094)
-Station Name (0008,1010)
-Study Description (0008,1030)
-Series Description (0008,103E)
-Institutional Department Name (0008,1040)
-Physician(s) of Record (0008,1048)
-Performing Physicians’ Name (0008,1050)
-Name of Physician(s) Reading Study (0008,1060)
-Operators’ Name (0008,1070)
-Admitting Diagnoses Description (0008,1080)
-Referenced SOP Instance UID (0008,1155)
-Derivation Description (0008,2111)
-Patient’s Name (0010,0010)
-Patient ID (0010,0020)
-Patient’s Birth Date (0010,0030)
-Patient’s Birth Time (0010,0032)
-Patient’s Sex (0010,0040)
-Other Patient Ids (0010,1000)
-Other Patient Names (0010,1001)
-Patient’s Age (0010,1010)
-Security Supplement - Attribute Level Confidentiality
-Page 14
-Patient’s Size (0010,1020)
-Patient’s Weight (0010,1030)
-Medical Record Locator (0010,1090)
-Ethnic Group (0010,2160)
-Occupation (0010,2180)
-Additional Patient’s History (0010,21B0)
-Patient Comments (0010,4000)
-Device Serial Number (0018,1000)
-Protocol Name (0018,1030)
-Study Instance UID (0020,000D)
-Series Instance UID (0020,000E)
-Study ID (0020,0010)
-Frame of Reference UID (0020,0052)
-Synchronization Frame of Reference UID (0020,0200)
-Image Comments (0020,4000)
-Request Attributes Sequence (0040,0275)
-UID (0040,A124)
-Content Sequence (0040,A730)
-Storage Media File-set UID (0088,0140)
-Referenced Frame of Reference UID (3006,0024)
-Related Frame of Reference UID (3006,00C2)
