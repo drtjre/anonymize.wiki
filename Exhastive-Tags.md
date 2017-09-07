@@ -1,3 +1,5 @@
+### All Tags of Possible Interest in De-identifying DICOMS
+
 ```
 (0008,0014);"InstanceCreatorUID";hash
 (0008,0018);"SOPInstanceUID";hash
